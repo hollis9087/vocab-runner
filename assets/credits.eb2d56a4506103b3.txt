@@ -1,0 +1,105 @@
+单词疾跑 V29 · 资源与许可
+
+限非商业使用。网页版将内置数据改为按内容分包，音频不重新编码。
+
+内置词汇材料来源与许可
+KyleBing / english-vocabulary, commit 731240a848dca14e2cf17510f384312b788863c1.
+托福正序词表 TOEFL_2、TOEFL_3 合并，按词头去重、校正并增补校园词汇。例句另参考同项目其他词表。
+V26 四级、六级、SAT、GRE 练习库取自上述项目同名词表，去重并校订，非考试机构发布的大纲。
+扩展词条另参考 ECDICT，许可见下。四个练习库与托福共享同词学习进度。
+部分英语例句取自 Tatoeba 英语 CC0 导出。音标取自词库并统一标记，缺省音标在制作时用 eSpeak NG 生成。
+真人男声口号 Jeffrey M. Smith / Kenney Voiceover Pack #1, Kenney Vleugels. CC0 1.0.
+https://opengameart.org/content/voiceover-pack-1
+https://creativecommons.org/publicdomain/zero/1.0/
+游戏只向本站读取资源。离线包就绪后可离线运行。声音素材经节选、静音裁剪、重采样、响度处理及 Opus 压缩，慢速为运行时变速。
+M: Benjamin V. Tucker (2019). MALD Word Items. University of Alberta. https://doi.org/10.7939/r3-v0jr-rr12
+Creative Commons Attribution-NonCommercial 4.0 International https://creativecommons.org/licenses/by-nc/4.0/
+Tucker et al. (2019), The Massive Auditory Lexical Decision Database, Behavior Research Methods 51, 1187–1204.
+W: Wikimedia Commons, En-us-{word}.ogg, copyright 2006, 2007 Dvortygirl. SWAC eng-wcp-us, copyright 2007 Nicolas Vion.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-wcp-us/readme.txt
+Creative Commons Attribution 2.0 https://creativecommons.org/licenses/by/2.0/
+Additional SWAC recordings trimmed, high-pass filtered, normalized, resampled and transcoded to Opus.
+Y: eng-wims-mary. Mary Maury / Association WimsEdu, © 2009 Bernadette Perrin-Riou.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-wims-mary/readme.txt
+J: eng-balm-judith. Judith Franck, © 2009 Association Shtooka.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-balm-judith/readme.txt
+Y and J: Creative Commons Attribution 3.0 United States https://creativecommons.org/licenses/by/3.0/us/
+E: eng-balm-emmanuel. © 2009 Emmanuel Revah.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-balm-emmanuel/readme.txt
+Creative Commons Attribution 2.0 France https://creativecommons.org/licenses/by/2.0/fr/
+L: Piper en_US LJSpeech medium 离线合成，LJ Speech Dataset 为公有领域语料。
+K: Kokoro 英语合成。S: Microsoft Zira Desktop, en-US, synthetic speech.
+本文件含非商业许可录音，限非商业使用。扩展库的例句与搭配点读使用本机离线英语语音。
+BSD 3-Clause License
+
+Copyright (c) 2022-2026, KyleBing
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+词义校核参考 ECDICT
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
