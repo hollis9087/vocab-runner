@@ -1,0 +1,237 @@
+单词疾跑 V33 · 资源与许可
+
+限非商业使用。网页版将内置数据改为按内容分包，音频不重新编码。
+
+内置词汇材料来源与许可
+KyleBing / english-vocabulary, commit 731240a848dca14e2cf17510f384312b788863c1.
+托福正序词表 TOEFL_2、TOEFL_3 合并，按词头去重、校正并增补校园词汇。例句另参考同项目其他词表。
+V26 四级、六级、SAT、GRE 练习库取自上述项目同名词表，去重并校订，非考试机构发布的大纲。
+扩展词条另参考 ECDICT，许可见下。四个练习库与托福共享同词学习进度。
+部分英语例句取自 Tatoeba 英语 CC0 导出。音标取自词库并统一标记，缺省音标在制作时用 eSpeak NG 生成。
+真人男声口号 Jeffrey M. Smith / Kenney Voiceover Pack #1, Kenney Vleugels. CC0 1.0.
+https://opengameart.org/content/voiceover-pack-1
+https://creativecommons.org/publicdomain/zero/1.0/
+游戏资源从本站读取。下载完成后，单人和同屏模式可离线运行。好友直连和房间匹配按需联网。原有朗读素材经节选、静音裁剪、重采样、响度处理及 Opus 压缩，慢速为运行时变速。
+M: Benjamin V. Tucker (2019). MALD Word Items. University of Alberta. https://doi.org/10.7939/r3-v0jr-rr12
+Creative Commons Attribution-NonCommercial 4.0 International https://creativecommons.org/licenses/by-nc/4.0/
+Tucker et al. (2019), The Massive Auditory Lexical Decision Database, Behavior Research Methods 51, 1187–1204.
+W: Wikimedia Commons, En-us-{word}.ogg, copyright 2006, 2007 Dvortygirl. SWAC eng-wcp-us, copyright 2007 Nicolas Vion.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-wcp-us/readme.txt
+Creative Commons Attribution 2.0 https://creativecommons.org/licenses/by/2.0/
+Additional SWAC recordings trimmed, high-pass filtered, normalized, resampled and transcoded to Opus.
+Y: eng-wims-mary. Mary Maury / Association WimsEdu, © 2009 Bernadette Perrin-Riou.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-wims-mary/readme.txt
+J: eng-balm-judith. Judith Franck, © 2009 Association Shtooka.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-balm-judith/readme.txt
+Y and J: Creative Commons Attribution 3.0 United States https://creativecommons.org/licenses/by/3.0/us/
+E: eng-balm-emmanuel. © 2009 Emmanuel Revah.
+https://fsi-languages.yojik.eu/audiocollections/detailled/eng-balm-emmanuel/readme.txt
+Creative Commons Attribution 2.0 France https://creativecommons.org/licenses/by/2.0/fr/
+L: Piper en_US LJSpeech medium 离线合成，LJ Speech Dataset 为公有领域语料。
+K: Kokoro 英语合成。S: Microsoft Zira Desktop, en-US, synthetic speech.
+本文件含非商业许可录音，限非商业使用。扩展库的例句与搭配点读使用本机离线英语语音。
+BSD 3-Clause License
+
+Copyright (c) 2022-2026, KyleBing
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+记忆小贴士 · 资料与许可 / Memory hints · License and credits
+本版本筛选并核对词内结构、词义派生关系与读音，另编中文助记和词间索引。词根和词缀只在指定词中解释，用法说明与考试释义可采用不同义项。上游作者未参与游戏制作或为其背书。
+The distinct memory-hint table (tips29, also included in the single-file edition) adapts selected data to Chinese learning prompts. The table is shared under CC BY-NC-SA 4.0. This notice does not change the licenses of the game code or other assets.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+MorphoLEX-en, Hugo Mailhot and the MorphoLEX team. Sánchez-Gutiérrez, C. H., Mailhot, H., Deacon, S. H. and Wilson, M. A. (2018), MorphoLEX: A derivational morphological database for 70,000 English words. Behavior Research Methods. https://doi.org/10.3758/s13428-017-0981-8
+https://github.com/hugomailhot/MorphoLex-en · CC BY-NC-SA 4.0
+Open English Wordnet 2026, Open English Wordnet team. Word relationships filtered by form and part of speech. https://en-word.net/downloads/english-wordnet-2026.xml.gz
+https://creativecommons.org/licenses/by/4.0/
+McCrae, J. P., Rademaker, A., Bond, F., Rudnicka, E. and Fellbaum, C. (2019). English WordNet 2019 – An Open-Source WordNet for English. https://aclanthology.org/2019.gwc-1.31/
+
+Chinese Open Wordnet 1.1 (Francis Bond, Shan Wang and Luís Morgado da Costa) · https://github.com/bond-lab/cow
+概念编号用于对齐中文义项和英语词典，结合已有课程和 ECDICT 核对词性，筛选并改写适合学习的义项。
+
+  1 This software and database is being provided to you, the LICENSEE, by  
+  2 the Open English Wordnet team under the Creative Commons Attribution 4.0  
+  3 International License (CC-BY 4.0).  
+  4                  
+  5 Open English Wordnet 2026 Copyright 2026 by the Open English Wordnet team.  
+  6   
+  7 Permission to use, copy, modify and distribute this software and  
+  8 database and its documentation for any purpose and without fee or  
+  9 royalty is hereby granted, provided that you agree to comply with  
+  10 the following copyright notice and statements, including the disclaimer,  
+  11 and that the same appear on ALL copies of the software, database and  
+  12 documentation, including modifications that you make for internal  
+  13 use or for distribution.  
+  14   
+  15 WordNet 3.1 Copyright 2011 by Princeton University.  All rights reserved.  
+  16   
+  17 THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+  18 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+  19 IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+  20 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+  21 ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+  22 OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+  23 INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+  24 OTHER RIGHTS.  
+  25   
+  26 The name of Princeton University or Princeton may not be used in  
+  27 advertising or publicity pertaining to distribution of the software  
+  28 and/or database.  Title to copyright in this software, database and  
+  29 any associated documentation shall at all times remain with  
+  30 Princeton University and LICENSEE agrees to preserve same.  
+
+Copyright: 2013, 2014 Francis Bond, Shan Wang
+           2015-2022 Francis Bond, Luís Morgado da Costa
+           2023-2026 Francis Bond
+
+Chinese Open WordNet
+
+This software and database is being provided to you, the LICENSEE
+under the following license.  By obtaining, using and/or copying this
+software and database, you agree that you have read, understood, and
+will comply with these terms and conditions:
+  
+  Permission to use, copy, modify and distribute this software and
+  database and its documentation for any purpose and without fee or
+  royalty is hereby granted, provided that you agree to comply with
+  the following copyright notice and statements, including the
+  disclaimer, and that the same appear on ALL copies of the software,
+  database and documentation, including modifications that you make
+  for internal use or for distribution.
+  
+Chinese Open Wordnet Copyright 2013,2014 by Francis Bond and Shan
+Wang; 2015-2022 by Francis Bond and Luís Morgado da Costa; 2023-2026
+by Francis Bond.  All rights reserved.
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND WE MAKE NO
+REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED.  BY WAY OF EXAMPLE,
+BUT NOT LIMITATION, WE MAKE NO REPRESENTATIONS OR WARRANTIES OF
+MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT INFRINGE
+ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+  
+Title to copyright in this software, database and any associated
+documentation shall at all times remain with the copyright holders and
+LICENSEE agrees to preserve same.
+
+CMUdict pronunciation cross-check · License
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+This work was supported in part by funding from the Defense Advanced
+Research Projects Agency, the Office of Naval Research and the National
+Science Foundation of the United States of America, and by member
+companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+V33 · 视听素材与制作说明 · License
+两只企鹅、服饰、载具、羽翼、交互图标在 Blender 中建模并渲染。游戏内使用透明帧图集和实时绘制，山谷、冰原、海底、云海、未来都市和环形星球为项目制作的分层场景。
+星空纹理取自 Rawdanitsu 的 Space Backgrounds（CC0），重新取色、分层与合成。
+https://opengameart.org/content/space-backgrounds-3
+https://opengameart.org/content/space-backgrounds-7
+Poly Haven 提供 Studio Small 08 环境光、Wool Boucle 和 Fabric Pattern 07 法线贴图（CC0）。
+https://polyhaven.com/a/studio_small_08
+https://polyhaven.com/a/wool_boucle
+https://polyhaven.com/a/fabric_pattern_07
+https://polyhaven.com/license
+Kenney Vleugels 的 Particle Pack 1.1、Interface Sounds 及 RPG Sound Effects（CC0），用于调色后的粒子、材质拟音和按键音。
+https://kenney.nl/assets/particle-pack
+https://opengameart.org/content/interface-sounds
+https://opengameart.org/content/50-rpg-sound-effects
+配乐为本游戏原创。钢琴、马林巴和颤音琴来自 Versilian Community Sample Library (VCSL, CC0)，鼓组与辅助打击乐来自 Virtuosity Drums（Versilian Studios，鼓手 Austin McMahon，CC0 1.0）。仅使用单音与单击采样并自行编曲混音。
+https://github.com/sgossner/VCSL
+https://github.com/sfzinstruments/virtuosity_drums
+以上新增素材的许可范围不覆盖内置词典、例句及英语朗读，原有使用限制仍然有效。
+
+词义校核参考 ECDICT
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
